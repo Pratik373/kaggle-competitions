@@ -1,7 +1,7 @@
 # Kaggle Competitions
 
-My daily Kaggle practice. Each day has its own folder.
+My Kaggle practice. Each competition has its own folder.
 
-| Day | Competition | Metric | CV score | Public score |
+| # | Competition | Metric | CV score | Public score |
 |-----|-------------|--------|----------|--------------|
-| 01 | [Predicting Employee Attrition](day-01-employee-attrition/) (Playground S6E12) | ROC AUC | 0.83638 | 0.83771 |
+| 01 | [Predicting Employee Attrition](competition-01-employee-attrition/) (Playground S6E12) | ROC AUC | 0.83638 | 0.83771 |

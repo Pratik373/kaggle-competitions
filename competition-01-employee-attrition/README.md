@@ -1,4 +1,4 @@
-# Day 01: Predicting Employee Attrition
+# Competition 01: Predicting Employee Attrition
 
 [Playground Series S6E12](https://www.kaggle.com/competitions/playground-series-s6e12): predict the probability that an employee leaves. Scored on ROC AUC.
 
