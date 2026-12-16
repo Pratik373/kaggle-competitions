@@ -1,0 +1,8 @@
+# Competition data and predictions (not redistributed)
+*.csv
+*.zip
+
+__pycache__/
+.ipynb_checkpoints/
+catboost_info/
+.claude/

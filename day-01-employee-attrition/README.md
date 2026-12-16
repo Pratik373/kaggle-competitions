@@ -1,0 +1,27 @@
+# Day 01: Predicting Employee Attrition
+
+[Playground Series S6E12](https://www.kaggle.com/competitions/playground-series-s6e12): predict the probability that an employee leaves. Scored on ROC AUC.
+
+## Files
+
+- `attrition.ipynb`: exploration, LightGBM baseline and blend
+- `scripts/screen.py`: one-fold comparison of ideas
+- `scripts/cv.py`: 5-fold blend of two LightGBM models and a neural network
+- `scripts/boost.py`: LightGBM, XGBoost and CatBoost blend
+
+## Results
+
+| Model | 5-fold CV AUC | Public score |
+|-------|---------------|--------------|
+| LightGBM baseline | 0.83552 | |
+| Stacked blend (LightGBM x2 + neural network) | 0.83638 | 0.83771 |
+
+## Run it
+
+Download the data from the competition page into this folder (it is not included here), then:
+
+```
+pip install pandas numpy scikit-learn matplotlib seaborn lightgbm xgboost catboost jupyter
+jupyter notebook attrition.ipynb
+python scripts/boost.py . submission_boost.csv
+```
