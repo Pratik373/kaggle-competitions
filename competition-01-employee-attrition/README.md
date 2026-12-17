@@ -16,6 +16,12 @@
 | LightGBM baseline | 0.83552 | |
 | Stacked blend (LightGBM x2 + neural network) | 0.83638 | 0.83771 |
 
+## Leaderboard
+
+Public score 0.83771, rank 970 at the time of the screenshot (the rank shifts as others submit).
+
+![Employee attrition leaderboard](leaderboard.png)
+
 ## Run it
 
 Download the data from the competition page into this folder (it is not included here), then:
