@@ -14,7 +14,12 @@
 | Model | 5-fold CV AUC | Public score |
 |-------|---------------|--------------|
 | LightGBM baseline | 0.83552 | |
-| Stacked blend (LightGBM x2 + neural network) | 0.83638 | 0.83771 |
+| Stacked blend (LightGBM x2 + neural network), Submission 1 | 0.83638 | 0.83771 |
+| XGBoost | 0.83598 | |
+| CatBoost | 0.83598 | |
+| Stacked blend (LightGBM x2 + XGBoost + CatBoost), Submission 2 | 0.83650 | pending |
+
+XGBoost and CatBoost are about as good as LightGBM here, and blending them in adds only about 0.0001.
 
 ## Leaderboard
 
