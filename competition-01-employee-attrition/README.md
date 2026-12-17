@@ -34,5 +34,5 @@ Download the data from the competition page into this folder (it is not included
 ```
 pip install pandas numpy scikit-learn matplotlib seaborn lightgbm xgboost catboost jupyter
 jupyter notebook attrition.ipynb
-python scripts/boost.py . submission_boost.csv
+python scripts/boost.py . submission_v2.csv
 ```
