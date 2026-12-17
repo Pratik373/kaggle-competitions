@@ -19,8 +19,8 @@
 | Stacked blend (LightGBM x2 + neural network), Submission 1 | 0.83638 | 0.83771 |
 | XGBoost | 0.83598 | |
 | CatBoost | 0.83598 | |
-| Stacked blend (LightGBM x2 + XGBoost + CatBoost), Submission 2 | 0.83650 | pending |
-| v3: 4-leaf LightGBM and depth-3 XGBoost with per-value target encoding, counts, burnout and work-life residuals and a logistic-regression start, plus 4-leaf LightGBM and CatBoost, Submission 3 | 0.83666 | pending |
+| Stacked blend (LightGBM x2 + XGBoost + CatBoost), Submission 2 | 0.83650 | 0.83775 |
+| v3: 4-leaf LightGBM and depth-3 XGBoost with per-value target encoding, counts, burnout and work-life residuals and a logistic-regression start, plus 4-leaf LightGBM and CatBoost, Submission 3 | 0.83666 | 0.83785 |
 
 XGBoost and CatBoost are about as good as LightGBM here, and blending them in adds only about 0.0001.
 
