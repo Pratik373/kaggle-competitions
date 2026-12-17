@@ -8,6 +8,8 @@
 - `scripts/screen.py`: one-fold comparison of ideas
 - `scripts/cv.py`: 5-fold blend of two LightGBM models and a neural network
 - `scripts/boost.py`: LightGBM, XGBoost and CatBoost blend
+- `scripts/features.py`, `scripts/cv_v3.py`, `scripts/stack.py`: v3 pipeline (`python scripts/cv_v3.py . lgb4_glm xgb3_glm lgb4_raw cat4`, then `python scripts/stack.py . submission_v3.csv`)
+- `scripts/screen_v3.py`: one-fold check of the v3 ideas
 
 ## Results
 
@@ -18,6 +20,7 @@
 | XGBoost | 0.83598 | |
 | CatBoost | 0.83598 | |
 | Stacked blend (LightGBM x2 + XGBoost + CatBoost), Submission 2 | 0.83650 | pending |
+| v3: 4-leaf LightGBM and depth-3 XGBoost with per-value target encoding, counts, burnout and work-life residuals and a logistic-regression start, plus 4-leaf LightGBM and CatBoost, Submission 3 | 0.83666 | pending |
 
 XGBoost and CatBoost are about as good as LightGBM here, and blending them in adds only about 0.0001.
 
