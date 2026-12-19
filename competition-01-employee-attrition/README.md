@@ -10,6 +10,8 @@
 - `scripts/boost.py`: LightGBM, XGBoost and CatBoost blend
 - `scripts/features.py`, `scripts/cv_v3.py`, `scripts/stack.py`: v3 pipeline (`python scripts/cv_v3.py . lgb4_glm xgb3_glm lgb4_raw cat4`, then `python scripts/stack.py . submission_v3.csv`)
 - `scripts/screen_v3.py`: one-fold check of the v3 ideas
+- `scripts/realmlp.py`: RealMLP neural network on the GPU
+- `scripts/average_seeds.py`: averages each model's seeds before stacking (`python scripts/cv_v3.py . --seed 7 --gpu lgb4_glm xgb3_glm lgb4_raw cat4`, then `python scripts/average_seeds.py . lgb4_glm xgb3_glm lgb4_raw cat4`)
 
 ## Results
 
@@ -21,6 +23,8 @@
 | CatBoost | 0.83598 | |
 | Stacked blend (LightGBM x2 + XGBoost + CatBoost), Submission 2 | 0.83650 | 0.83775 |
 | v3: 4-leaf LightGBM and depth-3 XGBoost with per-value target encoding, counts, burnout and work-life residuals and a logistic-regression start, plus 4-leaf LightGBM and CatBoost, Submission 3 | 0.83666 | 0.83785 |
+| RealMLP neural network (GPU), not used: stack weight about zero | 0.83320 | |
+| v4: the v3 stack with each model averaged over 3 seeds (42, 7, 2026), Submission 4 | 0.83667 | pending |
 
 XGBoost and CatBoost are about as good as LightGBM here, and blending them in adds only about 0.0001.
 
